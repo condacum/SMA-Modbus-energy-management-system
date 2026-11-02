@@ -92,7 +92,8 @@ The file "NODE-RED FLOWS Vx.x . JSON" contains al the flows in the pictures belo
 
 <img width="1950" height="690" alt="image" src="https://github.com/user-attachments/assets/ec90342d-65ab-411c-b23e-f5d08b6929f6" />
 
-<img width="2017" height="1001" alt="image" src="https://github.com/user-attachments/assets/6f3d7871-80cd-460c-b48a-703887583960" />
+<img width="3008" height="1457" alt="image" src="https://github.com/user-attachments/assets/cd633a3b-ab4a-415d-86f6-0519e408ee53" />
+
 
 The file SENSORS.YAML contains all of the the sensors I had to create in addition to already existing sensors. You will need to create them in your configuration.yaml file of your Home Assistant.  
 
