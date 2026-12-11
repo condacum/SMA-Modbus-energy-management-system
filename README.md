@@ -90,7 +90,7 @@ The file "NODE-RED FLOWS Vx.x . JSON" contains al the flows in the pictures belo
 
 <img width="1948" height="1080" alt="image" src="https://github.com/user-attachments/assets/35b91433-becc-4364-8fd3-2e3de4fe3e47" />
 
-<img width="1950" height="690" alt="image" src="https://github.com/user-attachments/assets/ec90342d-65ab-411c-b23e-f5d08b6929f6" />
+<img width="2872" height="1128" alt="image" src="https://github.com/user-attachments/assets/4d1edcf5-850e-4df1-97ba-2f80a98cdfaf" />
 
 <img width="3008" height="1457" alt="image" src="https://github.com/user-attachments/assets/cd633a3b-ab4a-415d-86f6-0519e408ee53" />
 
